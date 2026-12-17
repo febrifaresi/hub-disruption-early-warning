@@ -4,7 +4,11 @@ At the moment an inbound flight takes off, which of its passengers' onward conne
 
 An end-to-end data science project on 12.9 million real flights: monthly government files → tested data pipeline → misconnect model → cost-based decision rule → production-style monitoring, delivered as notebooks, a Streamlit ops dashboard and an executive deck.
 
-> Status: **in progress**. Pipeline, models, decision layer, monitoring, notebooks and dashboard are done; the deck and deployment are next.
+> Status: **complete**. Data pipeline (bronze → silver → gold, 16 data tests), EDA, misconnect models, cost-based decision layer, ten months of out-of-time monitoring, Streamlit ops dashboard and executive deck.
+
+**Live dashboard:** [misconnect-early-warning.streamlit.app](https://misconnect-early-warning.streamlit.app) · see [`dashboard/README.md`](dashboard/README.md)
+
+**Presentation:** [`deck/Hub Disruption Early Warning.pdf`](<deck/Hub Disruption Early Warning.pdf>) (15 slides) · see [`deck/README.md`](deck/README.md)
 
 **Why a US hub?** No flight-level public data exists for Gulf carriers. The US Department of Transportation publishes every domestic flight with tail numbers and delay causes. **Delta Air Lines at Atlanta (ATL)** is the closest public analogue to a single-hub carrier like Emirates at Dubai or Etihad at Abu Dhabi: one dominant hub, connecting banks, aircraft rotating through the hub all day. The method transfers; the numbers would be re-estimated on the carrier's own data.
 
